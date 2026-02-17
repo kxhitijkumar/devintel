@@ -1,0 +1,7 @@
+typer[all]
+sentence-transformers
+faiss-cpu
+networkx
+ollama
+rich
+questionary
